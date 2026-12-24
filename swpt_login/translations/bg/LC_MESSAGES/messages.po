@@ -235,7 +235,7 @@ msgid "Hide password"
 msgstr "Скриване на паролата"
 
 #: templates/change_email_login.html:43
-#: templates/enter_verification_code.html:36 templates/login.html:43
+#: templates/enter_verification_code.html:37 templates/login.html:43
 msgid "Log in"
 msgstr "Вход"
 
@@ -533,11 +533,11 @@ msgstr ""
 msgid "Verification code"
 msgstr "Код за потвърждение"
 
-#: templates/enter_verification_code.html:30
+#: templates/enter_verification_code.html:31
 msgid "Enter the verification code"
 msgstr "Въведете кода за потвърждение"
 
-#: templates/enter_verification_code.html:43 templates/login.html:57
+#: templates/enter_verification_code.html:44 templates/login.html:57
 msgid "Lost access to your email?"
 msgstr "Изгубен достъп до имeйл?"
 
